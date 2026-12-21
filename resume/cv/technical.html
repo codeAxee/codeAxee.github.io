@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amad Naseem - Technical CV</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2318233A%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Georgia,serif%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EAN%3C/text%3E%3C/svg%3E">
+<style>
+@page { size: Letter; margin: 0.42in 0.55in 0.4in; }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: #2b3240; font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 9.3pt; line-height: 1.34; }
+a { color: #1f5fd6; text-decoration: none; }
+b { color: #1f2633; font-weight: 600; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: 20pt; margin: 0 0 2px; color: #1f2633; letter-spacing: .2px; }
+h2 { font-family: Georgia, "Times New Roman", serif; font-size: 11.3pt; margin: 0 0 4px; padding-bottom: 2px;
+     border-bottom: 1.5px solid #1f2633; color: #1f2633; letter-spacing: .3px; break-after: avoid; }
+h3 { font-family: Georgia, "Times New Roman", serif; font-size: 10.1pt; margin: 5px 0 1px; color: #1f2633; break-after: avoid; }
+p { margin: 0 0 4px; }
+section { padding-top: 6px; }
+ul { margin: 2px 0 0; padding-left: 13px; }
+li { margin: 0 0 1.5px; padding-left: 1px; }
+li::marker { color: #6b7385; }
+header { text-align: center; padding-bottom: 6px; border-bottom: 1px solid #d9dde5; }
+.role { font-size: 10pt; color: #3a4252; margin-bottom: 3px; }
+.contact { font-size: 9pt; color: #3a4252; }
+.contact span { white-space: nowrap; display: inline-block; }
+.contact span + span::before { content: "\00B7"; margin: 0 7px; color: #8a93a3; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.title { font-family: Georgia, "Times New Roman", serif; font-size: 10.1pt; font-weight: 700; color: #1f2633; }
+.org { font-weight: 600; }
+.meta { font-weight: 600; white-space: nowrap; font-size: 9pt; color: #2b3240; }
+.item { margin: 0 0 5px; break-inside: avoid; }
+.muted { color: #5b6475; }
+.small { font-size: 8.6pt; }
+table { border-collapse: collapse; width: 100%; }
+.screen-bar { display: none; }
+@media screen {
+  html { background: #e8ecf1; }
+  body { max-width: 8.5in; margin: 0 auto 32px; padding: 0.42in 0.55in 0.4in; background: #fff; box-shadow: 0 2px 10px rgba(20,30,50,.12); }
+  .screen-bar { display: flex; justify-content: space-between; max-width: 8.5in; margin: 18px auto 10px; padding: 0 2px;
+                font: 13px/1.4 "Segoe UI", system-ui, sans-serif; }
+  .screen-bar a { color: #1f5fd6; }
+}
+@media print { .screen-bar { display: none !important; } }
+
+table.matrix { font-size: 8.8pt; margin-top: 2px; }
+table.matrix th { text-align: left; font-weight: 600; color: #1f2633; border-bottom: 1.2px solid #1f2633; padding: 2px 6px 2px 0; }
+table.matrix td { vertical-align: top; padding: 3px 8px 3px 0; border-bottom: 1px solid #e1e5ec; }
+table.matrix td:first-child { width: 22%; } table.matrix td:nth-child(2) { width: 42%; }
+table.matrix tr { break-inside: avoid; }
+</style>
+</head>
+<body>
+<div class="screen-bar"><a href="../">All CV formats</a><a href="../pdf/Amad-Naseem-CV-Technical.pdf" download>Download PDF</a></div>
+<header>
+  <h1>Amad Naseem</h1>
+  <div class="role">Senior Software Engineer: backend, AI and integrations</div>
+  <div class="contact"><span><a href="mailto:amadnaseem05@gmail.com">amadnaseem05@gmail.com</a></span><span>+92 320 2210745</span><span><a href="https://www.linkedin.com/in/amad-naseem-8bba1b205">in/amad-naseem-8bba1b205</a></span><span><a href="https://github.com/AmadNaseem">github.com/AmadNaseem</a></span></div>
+</header>
+<section><h2>SUMMARY</h2>
+<p><b>6+ years</b> building backend, AI and real-time systems in TypeScript, Python, Golang and Kotlin on AWS and GCP. Strongest in production LLM features, third-party integrations and telephony.</p></section>
+<section><h2>COMPETENCY MATRIX</h2>
+<table class="matrix"><tr><th>Area</th><th>What I have built with it</th><th>Tools</th></tr><tr><td><b>LLM applications and agents</b></td><td>Production voice agent and in-app agent: tool use, streaming, approval steps, guardrails, eval suites, cost tracking</td><td>Claude, OpenAI, Gemini, Twilio ConversationRelay</td></tr><tr><td><b>Retrieval and on-device AI</b></td><td>RAG with cited sources; hybrid keyword + vector search; offline inference on phones and laptops</td><td>pgvector, BM25, Ollama, llama.cpp, GGUF</td></tr><tr><td><b>Backend and APIs</b></td><td>Microservices, job queues, REST, WebSocket and SOAP APIs, real-time GraphQL</td><td>Node.js, NestJS, Express, FastAPI, Golang, BullMQ, Hasura</td></tr><tr><td><b>Integrations</b></td><td>Two-way OTA connectivity, webhooks, supplier APIs, multi-tenant connections</td><td>Airbnb, GetYourGuide, Viator, Rezdy, OCTO, Stripe Connect</td></tr><tr><td><b>Data</b></td><td>Relational and document stores, migrations, two-way sync between systems</td><td>PostgreSQL, MongoDB, DynamoDB, Redis, Prisma, Drizzle</td></tr><tr><td><b>Cloud and DevOps</b></td><td>Serverless, containers, CI that boots the full stack, observability</td><td>AWS (Lambda, S3, KMS, ECS), GCP (Cloud Run, Firebase), Docker, Kubernetes, GitHub Actions, Datadog</td></tr><tr><td><b>Telephony and real-time media</b></td><td>Call center, IVR, SIP at 21,000 channels, video calls and live broadcasts</td><td>Twilio, Asterisk, SIP, WebRTC, Socket.IO</td></tr><tr><td><b>Mobile and desktop</b></td><td>Native apps on Google Play, custom renderers, monetization</td><td>Kotlin, Jetpack Compose, NDK, OpenGL ES 3.0, Rust, Tauri, Play Billing, AdMob, Unity Ads</td></tr><tr><td><b>Quality and security</b></td><td>Unit, integration and adversarial tests; encrypted user keys; secrets management</td><td>Jest, eval harnesses, AWS KMS, Secrets Manager</td></tr></table></section>
+<section><h2>SYSTEMS BUILT</h2><ul><li><b>AI phone assistant</b>: WebSocket voice pipeline on Twilio ConversationRelay; Claude Haiku answers live turns and Sonnet writes summaries; caller verification, booking look-ups, case creation and hand-off to human agents.</li><li><b>In-app AI agent</b>: streamed tool steps, parallel look-ups and approval cards for every write; bring-your-own Claude / OpenAI / Gemini keys under KMS and budget caps; 8.4 s to 3.8 s median answer time.</li><li><b>Distribution layer</b>: Airbnb Experiences, GetYourGuide, Viator and Rezdy connectors on one shared inventory; OCTO supplier API; per-operator OTA accounts; queues that park and retry problem bookings.</li><li><b>Availability engine</b>: resource pools, dedicated, shared and feeder-shuttle vehicles, seasons and per-departure seats (200+ PRs).</li><li><b>Call center</b>: Twilio queues, IVR self-service, voicemail transcripts, warm transfer and SMS at RingCentral parity.</li><li><b>Telecom platform</b>: Redis and RabbitMQ behind 21,000 SIP channels for 20M+ users; 200+ servers on ESXi.</li></ul></section>
+<section><h2>EMPLOYMENT</h2><div class="item"><div class="row"><span class="title">Senior Software Engineer</span><span class="meta">Aug 2024 &ndash; Present, Niagara Falls, ON, Canada (remote)</span></div><div class="row"><span class="org">Tripshepherd</span><span class="meta"><a href="https://www.seesight-tours.com/">seesight-tours.com</a></span></div></div><div class="item"><div class="row"><span class="title">Software Engineer</span><span class="meta">Sep 2023 &ndash; Aug 2024, Islamabad, Pakistan</span></div><div class="row"><span class="org">FutureNostics</span><span class="meta"><a href="https://www.futurenostics.com/">futurenostics.com</a></span></div></div><div class="item"><div class="row"><span class="title">Backend Developer</span><span class="meta">Mar 2020 &ndash; Sep 2023, Islamabad, Pakistan</span></div><div class="row"><span class="org">Bakhabar Kissan</span><span class="meta"><a href="https://bkk.ag/">bkk.ag</a></span></div></div></section>
+<section><h2>PUBLISHED APPS</h2><div class="item"><div class="row"><span class="title">AntapexAI: Offline AI &amp; Images (Android)</span><span class="meta"><a href="https://play.google.com/store/apps/details?id=com.antapexai.app">play.google.com/store/apps/details?id=com.antapexai.app</a></span></div><ul><li>Private on-device AI: offline chat with <b>Qwen3 GGUF</b> models via <b>llama.cpp</b> (JNI, NDK) and on-device image generation.</li></ul></div><div class="item"><div class="row"><span class="title">AntapexAI Desktop (Windows)</span><span class="meta"><a href="https://codeaxee.github.io/antapexai/desktop/">codeaxee.github.io/antapexai/desktop</a></span></div><ul><li>Local AI hub in <b>Rust + Tauri</b>: offline <b>Qwen3-4B</b> chat, image generation, photo Q&amp;A and agents; encrypted phone sync.</li></ul></div><div class="item"><div class="row"><span class="title">Block Bloom: Garden Puzzle</span><span class="meta"><a href="https://play.google.com/store/apps/details?id=com.codeaxee.blockbloom">play.google.com/store/apps/details?id=com.codeaxee.blockbloom</a></span></div><ul><li>Offline block puzzle with 1,000 levels and a 3D cube mode; custom <b>OpenGL ES 3.0</b> renderer; rewarded and interstitial ads.</li></ul></div><div class="item"><div class="row"><span class="title">Offline Games: Ludo &amp; Cricket</span><span class="meta"><a href="https://play.google.com/store/apps/details?id=com.towerbloxx.game">play.google.com/store/apps/details?id=com.towerbloxx.game</a></span></div><ul><li>17 offline games (3D cricket, bowling, racing, Ludo, chess, cards); custom 3D renderer, 2-player over <b>Nearby Connections</b>.</li></ul></div><div class="item"><div class="row"><span class="title">HASNA: Prayer, Qur'an &amp; Dua</span><span class="meta"><a href="https://play.google.com/store/apps/details?id=com.codeaxee.hasna">play.google.com/store/apps/details?id=com.codeaxee.hasna</a></span></div><ul><li>Islamic companion with prayer times, Qur'an, hadith, duas, tasbih and home-screen widgets.</li></ul></div></section>
+<section><h2>EDUCATION &amp; CERTIFICATIONS</h2><div class="row"><span><b>B.S. Software Engineering, Mirpur University of Science and Technology (MUST), Mirpur, AJK</b></span><span class="meta">2016 &ndash; 2020</span></div>
+<div class="row"><span><b>Face Detection &amp; Recognition from Images &amp; Videos Based on CNN &amp; Raspberry Pi</b>, <i>Computation</i> 10(9), 2022 (co-author)</span><span class="meta"><a href="https://doi.org/10.3390/computation10090148">doi.org/10.3390/computation10090148</a></span></div>
+<div><b>Certifications (2024)</b>: Node.js on GCP (Udemy) &middot; AWS Solutions Architect Associate (Udemy) &middot; IBM Front-End Developer (Coursera)</div></section>
+</body>
+</html>

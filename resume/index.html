@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amad Naseem: CV in every format</title>
+<meta name="description" content="Amad Naseem, senior software engineer. Download the CV as a standard, ATS, technical, academic, narrative or creative version, with a cover letter.">
+<meta name="theme-color" content="#14213D">
+<meta property="og:title" content="Amad Naseem: CV in every format">
+<meta property="og:description" content="Senior software engineer: AI, integrations and real-time systems. Every version of the CV, ready to download.">
+<meta property="og:image" content="https://codeaxee.github.io/resume/img/reverse-chronological.jpg">
+<link rel="canonical" href="https://codeaxee.github.io/resume/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2318233A%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Georgia,serif%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EAN%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --navy: #14213D; --navy2: #1E2E55; --ink: #1B2440; --slate: #56617A; --paper: #F5F6FB; --line: #DCE1EC; --amber: #FFB627;
+  --serif: "Iowan Old Style", "Charter", "Sitka Heading", "Sitka Text", Georgia, serif;
+  --sans: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); scroll-behavior: smooth; }
+body { margin: 0; font: 16px/1.6 var(--sans); }
+a { color: var(--d, #1E47D0); }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+/* hero */
+.hero { background: var(--navy); color: #fff; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 36px; align-items: center; padding-top: 70px; padding-bottom: 64px; }
+.hero h1 { font: 700 clamp(2.6rem, 6vw, 4.1rem)/1.02 var(--serif); letter-spacing: -0.015em; margin: 0 0 16px; }
+.hero .role { font: 1.25rem/1.45 var(--serif); margin: 0 0 18px; max-width: 32ch; color: #E8ECF7; }
+.hero .intro { color: #B9C3DB; margin: 0 0 30px; max-width: 50ch; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+.cta .primary { background: var(--amber); color: var(--navy); text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 8px;
+                 box-shadow: 0 4px 0 #C98A00; transition: transform .12s ease, box-shadow .12s ease; }
+.cta .primary:hover { transform: translateY(-1px); box-shadow: 0 5px 0 #C98A00; }
+.cta .primary:active { transform: translateY(3px); box-shadow: 0 1px 0 #C98A00; }
+.cta .second { color: #fff; text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 8px; box-shadow: inset 0 0 0 2px #fff; }
+.cta .second:hover { background: rgba(255,255,255,.1); }
+.cta .plain { color: #fff; font-weight: 600; text-underline-offset: 4px; }
+
+.fan { position: relative; height: 330px; }
+.sheet { position: absolute; left: 50%; top: 16px; width: 200px; margin-left: -100px; transition: transform 1s cubic-bezier(.2,.8,.2,1); }
+.sheet::before { content: ""; position: absolute; inset: 0; background: var(--c); border-radius: 6px; transform: translate(10px, 10px); }
+.sheet img { position: relative; display: block; width: 100%; height: auto; background: #fff; border-radius: 3px; box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+.fan .s0 { transform: translate(-86px, 26px) rotate(-10deg); }
+.fan .s1 { transform: translate(86px, 26px) rotate(9deg); }
+.fan .s2 { transform: translate(0, 0) rotate(-1.5deg); }
+.js .fan:not(.open) .sheet { transform: translate(0, 18px) rotate(0); }
+
+.stripe { display: flex; height: 8px; }
+.stripe span { flex: 1; }
+
+/* tabs */
+nav.tabs { padding: 26px 0 6px; }
+nav.tabs ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+nav.tabs a { display: inline-flex; align-items: center; gap: 9px; background: var(--c); color: var(--on); text-decoration: none; font-weight: 600;
+              font-size: .95rem; padding: 8px 10px 8px 15px; border-radius: 999px; transition: transform .15s ease, box-shadow .15s ease; }
+nav.tabs a:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(20,33,61,.18); }
+nav.tabs .n { background: rgba(255,255,255,.92); color: var(--ink); font-size: .8rem; min-width: 24px; height: 24px; border-radius: 999px;
+               display: inline-grid; place-items: center; padding: 0 6px; }
+
+/* folders */
+.folder { margin: 44px 0 0; scroll-margin-top: 16px; }
+.tab { display: inline-block; background: var(--c); color: var(--on); padding: 12px 22px 10px; border-radius: 14px 14px 0 0; }
+.tab h2 { font: 700 1.55rem/1.2 var(--serif); margin: 0; }
+.folder .body { background: color-mix(in srgb, var(--c) 13%, #fff); border-top: 6px solid var(--c); border-radius: 0 16px 16px 16px; padding: 18px 22px 22px; }
+.lead { color: var(--ink); margin: 0 0 16px; max-width: 62ch; }
+.docs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.doc { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 18px; background: #fff; border-radius: 12px; padding: 16px;
+        box-shadow: 0 1px 2px rgba(20,33,61,.08); }
+.thumb { align-self: start; }
+.thumb img { display: block; width: 132px; height: auto; border-radius: 3px; background: #fff;
+              box-shadow: 0 0 0 1px var(--line), 5px 5px 0 var(--c); transition: transform .2s ease, box-shadow .2s ease; }
+.doc:hover .thumb img { transform: translate(-2px, -2px); box-shadow: 0 0 0 1px var(--line), 8px 8px 0 var(--c); }
+.txt h3 { font: 700 1.2rem/1.3 var(--serif); margin: 0 0 6px; }
+.txt h3 a { color: var(--ink); text-decoration: none; }
+.txt h3 a:hover { color: var(--d); }
+.best { margin: 0 0 6px; font-size: .95rem; }
+.start { display: inline-block; background: #FFE27A; padding: 1px 8px; border-radius: 4px; margin: 0 0 8px; font-size: .88rem; font-weight: 600; }
+.facts { margin: 0 0 12px; color: var(--slate); font-size: .88rem; }
+.act { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 0; }
+.act .btn { background: var(--d); color: #fff; text-decoration: none; font-weight: 600; font-size: .88rem; padding: 8px 13px; border-radius: 7px; }
+.act .btn:hover { filter: brightness(1.12); }
+.act .web { color: var(--d); font-weight: 600; font-size: .88rem; text-underline-offset: 3px; }
+
+footer { margin-top: 60px; background: var(--navy); color: #B9C3DB; }
+footer .wrap { padding-top: 34px; padding-bottom: 44px; }
+footer p { margin: 0 0 8px; }
+footer a { color: #fff; text-underline-offset: 3px; }
+footer .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+
+@media (max-width: 900px) { .docs { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .hero .wrap { grid-template-columns: 1fr; padding-top: 44px; padding-bottom: 30px; gap: 10px; }
+  .fan { height: 280px; transform: scale(.8); transform-origin: top center; }
+  .doc { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 14px; }
+  .thumb img { width: 92px; }
+  .folder .body { padding: 14px; border-radius: 0 12px 12px 12px; }
+  .tab h2 { font-size: 1.3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sheet, .thumb img, nav.tabs a, .cta .primary { transition: none; }
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Amad Naseem</h1>
+      <p class="role">Senior software engineer working on AI, integrations and real-time systems.</p>
+      <p class="intro">Every version of my CV, each shaped for a different reader, plus a cover letter and ready-to-send email wording. Each one is a PDF to download and a web page to read.</p>
+      <div class="cta">
+        <a class="primary" href="pdf/Amad-Naseem-CV-Reverse-Chronological.pdf" download>Download my CV</a>
+        <a class="second" href="cv/cover-letter.html">Read the cover letter</a>
+        <a class="plain" href="Amad-Naseem-CV-all-formats.zip" download>Download everything (ZIP)</a>
+      </div>
+    </div>
+    <div class="fan" aria-hidden="true"><div class="sheet s0" style="--c:#E23F92"><img src="img/creative.jpg" alt="" width="200" height="259"></div><div class="sheet s1" style="--c:#7C4DFF"><img src="img/academic.jpg" alt="" width="200" height="283"></div><div class="sheet s2" style="--c:#FFB627"><img src="img/reverse-chronological.jpg" alt="" width="200" height="259"></div></div>
+  </div>
+  <div class="stripe" aria-hidden="true"><span style="background:#3D6BFF"></span><span style="background:#F2542D"></span><span style="background:#FFB627"></span><span style="background:#7C4DFF"></span><span style="background:#E23F92"></span><span style="background:#109A5A"></span></div>
+</header>
+<div class="wrap">
+  <nav class="tabs" aria-label="Formats by audience"><ul><li><a href="#jobs" style="--c:#3D6BFF;--on:#fff">Applying for a job<span class="n">4</span></a></li><li><a href="#apply" style="--c:#F2542D;--on:#fff">Sending your application<span class="n">2</span></a></li><li><a href="#change" style="--c:#FFB627;--on:#1B2440">Changing direction<span class="n">1</span></a></li><li><a href="#academia" style="--c:#7C4DFF;--on:#fff">Universities and research funding<span class="n">2</span></a></li><li><a href="#media" style="--c:#E23F92;--on:#fff">Portfolio and video<span class="n">2</span></a></li><li><a href="#regional" style="--c:#109A5A;--on:#fff">Pakistan and South Asia<span class="n">1</span></a></li></ul></nav>
+  <main>
+  <section class="folder" id="jobs" style="--c:#3D6BFF;--d:#1E47D0;--on:#fff">
+    <div class="tab"><h2>Applying for a job</h2></div>
+    <div class="body">
+      <p class="lead">Pick one of these for a job application. If you are not sure, use the first.</p>
+      <div class="docs">
+      <article class="doc" id="reverse-chronological">
+        <a class="thumb" href="cv/reverse-chronological.html" tabindex="-1" aria-hidden="true"><img src="img/reverse-chronological.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/reverse-chronological.html">Reverse-chronological CV</a></h3>
+          <p class="best">Most job applications. Latest role first, with live apps and projects.</p>
+          <p class="start">Start here if you are not sure which one to send.</p>
+          <p class="facts">2 pages, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Reverse-Chronological.pdf" download>Download PDF</a><a class="web" href="cv/reverse-chronological.html">Open the web version</a></p>
+        </div>
+      </article>
+      <article class="doc" id="ats-resume">
+        <a class="thumb" href="cv/ats-resume.html" tabindex="-1" aria-hidden="true"><img src="img/ats-resume.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/ats-resume.html">One-page ATS r&eacute;sum&eacute;</a></h3>
+          <p class="best">US and UK employers and online application forms. Plain single column that applicant tracking systems read cleanly.</p>
+          
+          <p class="facts">1 page, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-ATS-Resume.pdf" download>Download PDF</a><a class="web" href="cv/ats-resume.html">Open the web version</a></p>
+        </div>
+      </article>
+      <article class="doc" id="combination">
+        <a class="thumb" href="cv/combination.html" tabindex="-1" aria-hidden="true"><img src="img/combination.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/combination.html">Combination (hybrid) CV</a></h3>
+          <p class="best">Contract and freelance roles. Achievements and skills up front, dated history after.</p>
+          
+          <p class="facts">2 pages, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Combination.pdf" download>Download PDF</a><a class="web" href="cv/combination.html">Open the web version</a></p>
+        </div>
+      </article>
+      <article class="doc" id="technical">
+        <a class="thumb" href="cv/technical.html" tabindex="-1" aria-hidden="true"><img src="img/technical.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/technical.html">Technical CV</a></h3>
+          <p class="best">Engineering managers and technical screens. A competency matrix with the systems behind each skill.</p>
+          
+          <p class="facts">2 pages, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Technical.pdf" download>Download PDF</a><a class="web" href="cv/technical.html">Open the web version</a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  <section class="folder" id="apply" style="--c:#F2542D;--d:#B8361A;--on:#fff">
+    <div class="tab"><h2>Sending your application</h2></div>
+    <div class="body">
+      <p class="lead">A cover letter to go with the CV, and ready-made words for the email or message.</p>
+      <div class="docs">
+      <article class="doc" id="cover-letter">
+        <a class="thumb" href="cv/cover-letter.html" tabindex="-1" aria-hidden="true"><img src="img/cover-letter.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/cover-letter.html">Cover letter</a></h3>
+          <p class="best">Goes with any CV above. One page on what I have built and how I work.</p>
+          
+          <p class="facts">1 page, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-Cover-Letter.pdf" download>Download PDF</a><a class="web" href="cv/cover-letter.html">Open the web version</a></p>
+        </div>
+      </article>
+      <article class="doc" id="email-templates">
+        <a class="thumb" href="cv/email-templates.html" tabindex="-1" aria-hidden="true"><img src="img/email-templates.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/email-templates.html">Email and message templates</a></h3>
+          <p class="best">Ready-to-send application email, a short LinkedIn or WhatsApp message, and a follow-up.</p>
+          
+          <p class="facts">1 page, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-Email-Templates.pdf" download>Download PDF</a><a class="web" href="cv/email-templates.html">Open the web version</a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  <section class="folder" id="change" style="--c:#FFB627;--d:#7A5000;--on:#1B2440">
+    <div class="tab"><h2>Changing direction</h2></div>
+    <div class="body">
+      <p class="lead">When the skills matter more than the job titles.</p>
+      <div class="docs">
+      <article class="doc" id="functional">
+        <a class="thumb" href="cv/functional.html" tabindex="-1" aria-hidden="true"><img src="img/functional.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/functional.html">Functional (skills-based) CV</a></h3>
+          <p class="best">Moving into a new area, such as applied AI. Grouped by capability, with a short employment list.</p>
+          
+          <p class="facts">2 pages, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Functional.pdf" download>Download PDF</a><a class="web" href="cv/functional.html">Open the web version</a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  <section class="folder" id="academia" style="--c:#7C4DFF;--d:#5427D9;--on:#fff">
+    <div class="tab"><h2>Universities and research funding</h2></div>
+    <div class="body">
+      <p class="lead">For admissions, scholarships, research posts and grant applications.</p>
+      <div class="docs">
+      <article class="doc" id="academic">
+        <a class="thumb" href="cv/academic.html" tabindex="-1" aria-hidden="true"><img src="img/academic.jpg" alt="" loading="lazy" width="132" height="187"></a>
+        <div class="txt">
+          <h3><a href="cv/academic.html">Academic CV</a></h3>
+          <p class="best">Master's and PhD admissions, scholarships and research posts. Education, publication and research experience first.</p>
+          
+          <p class="facts">2 pages, A4</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Academic.pdf" download>Download PDF</a><a class="web" href="cv/academic.html">Open the web version</a></p>
+        </div>
+      </article>
+      <article class="doc" id="narrative">
+        <a class="thumb" href="cv/narrative.html" tabindex="-1" aria-hidden="true"><img src="img/narrative.jpg" alt="" loading="lazy" width="132" height="187"></a>
+        <div class="txt">
+          <h3><a href="cv/narrative.html">Narrative CV</a></h3>
+          <p class="best">UK and European research funders that ask for the R4RI format: contributions, with evidence.</p>
+          
+          <p class="facts">1 page, A4</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Narrative.pdf" download>Download PDF</a><a class="web" href="cv/narrative.html">Open the web version</a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  <section class="folder" id="media" style="--c:#E23F92;--d:#A8135F;--on:#fff">
+    <div class="tab"><h2>Portfolio and video</h2></div>
+    <div class="body">
+      <p class="lead">For a personal site, networking, or a short video introduction.</p>
+      <div class="docs">
+      <article class="doc" id="creative">
+        <a class="thumb" href="cv/creative.html" tabindex="-1" aria-hidden="true"><img src="img/creative.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/creative.html">Creative (infographic) CV</a></h3>
+          <p class="best">Portfolio links, networking and personal sites. One visual page with a career timeline.</p>
+          
+          <p class="facts">1 page, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Creative.pdf" download>Download PDF</a><a class="web" href="cv/creative.html">Open the web version</a></p>
+        </div>
+      </article>
+      <article class="doc" id="video-cv-script">
+        <a class="thumb" href="cv/video-cv-script.html" tabindex="-1" aria-hidden="true"><img src="img/video-cv-script.jpg" alt="" loading="lazy" width="132" height="171"></a>
+        <div class="txt">
+          <h3><a href="cv/video-cv-script.html">Video CV script</a></h3>
+          <p class="best">Recording a 90-second video CV to send alongside the written one.</p>
+          
+          <p class="facts">1 page, US Letter</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Video-Script.pdf" download>Download PDF</a><a class="web" href="cv/video-cv-script.html">Open the web version</a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  <section class="folder" id="regional" style="--c:#109A5A;--d:#0A6E40;--on:#fff">
+    <div class="tab"><h2>Pakistan and South Asia</h2></div>
+    <div class="body">
+      <p class="lead">For employers that ask for a biodata.</p>
+      <div class="docs">
+      <article class="doc" id="biodata">
+        <a class="thumb" href="cv/biodata.html" tabindex="-1" aria-hidden="true"><img src="img/biodata.jpg" alt="" loading="lazy" width="132" height="187"></a>
+        <div class="txt">
+          <h3><a href="cv/biodata.html">Biodata</a></h3>
+          <p class="best">Employers in Pakistan and South Asia that ask for a biodata.</p>
+          
+          <p class="facts">2 pages, A4</p>
+          <p class="act"><a class="btn" href="pdf/Amad-Naseem-CV-Biodata.pdf" download>Download PDF</a><a class="web" href="cv/biodata.html">Open the web version</a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <p>Get in touch: <a href="mailto:amadnaseem05@gmail.com">amadnaseem05@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/amad-naseem-8bba1b205">LinkedIn</a><a href="https://github.com/AmadNaseem">GitHub</a><a href="https://play.google.com/store/apps/developer?id=codeAxee">My apps on Google Play</a><a href="https://codeaxee.github.io/antapexai/">AntapexAI</a><a href="https://codeaxee.github.io/games/">Games</a></p>
+    <p>Updated December 2026.</p>
+  </div>
+</footer>
+<script>
+requestAnimationFrame(function () { setTimeout(function () { document.querySelector('.fan').classList.add('open'); }, 150); });
+</script>
+</body>
+</html>
