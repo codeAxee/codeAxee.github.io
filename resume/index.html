@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%2318233A%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Georgia,serif%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EAN%3C/text%3E%3C/svg%3E">
 <style>
 :root {
-  --navy: #14213D; --navy2: #1E2E55; --ink: #1B2440; --slate: #56617A; --paper: #F5F6FB; --line: #DCE1EC; --amber: #FFB627;
+  --navy: #14213D; --navy2: #1E2E55; --ink: #1B2440; --slate: #56617A; --paper: #E9ECF1; --line: #DCE1EC; --amber: #FFB627;
   --serif: "Iowan Old Style", "Charter", "Sitka Heading", "Sitka Text", Georgia, serif;
   --sans: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -55,20 +55,21 @@ a { color: var(--d, #1E47D0); }
 nav.tabs { padding: 26px 0 6px; }
 nav.tabs ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 nav.tabs a { display: inline-flex; align-items: center; gap: 9px; background: var(--c); color: var(--on); text-decoration: none; font-weight: 600;
-              font-size: .95rem; padding: 8px 10px 8px 15px; border-radius: 999px; transition: transform .15s ease, box-shadow .15s ease; }
+              font-size: .95rem; padding: 8px 10px 8px 15px; border-radius: 999px; box-shadow: 0 2px 6px rgba(20,33,61,.16); transition: transform .15s ease, box-shadow .15s ease; }
 nav.tabs a:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(20,33,61,.18); }
 nav.tabs .n { background: rgba(255,255,255,.92); color: var(--ink); font-size: .8rem; min-width: 24px; height: 24px; border-radius: 999px;
                display: inline-grid; place-items: center; padding: 0 6px; }
 
 /* folders */
-.folder { margin: 44px 0 0; scroll-margin-top: 16px; }
+.folder { margin: 44px 0 0; scroll-margin-top: 16px; filter: drop-shadow(0 12px 22px rgba(20,33,61,.13)) drop-shadow(0 2px 4px rgba(20,33,61,.08)); }
 .tab { display: inline-block; background: var(--c); color: var(--on); padding: 12px 22px 10px; border-radius: 14px 14px 0 0; }
 .tab h2 { font: 700 1.55rem/1.2 var(--serif); margin: 0; }
 .folder .body { background: color-mix(in srgb, var(--c) 13%, #fff); border-top: 6px solid var(--c); border-radius: 0 16px 16px 16px; padding: 18px 22px 22px; }
 .lead { color: var(--ink); margin: 0 0 16px; max-width: 62ch; }
 .docs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .doc { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 18px; background: #fff; border-radius: 12px; padding: 16px;
-        box-shadow: 0 1px 2px rgba(20,33,61,.08); }
+        box-shadow: 0 1px 3px rgba(20,33,61,.10), 0 8px 20px rgba(20,33,61,.10); transition: box-shadow .2s ease, transform .2s ease; }
+.doc:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(20,33,61,.10), 0 14px 30px rgba(20,33,61,.16); }
 .thumb { align-self: start; }
 .thumb img { display: block; width: 132px; height: auto; border-radius: 3px; background: #fff;
               box-shadow: 0 0 0 1px var(--line), 5px 5px 0 var(--c); transition: transform .2s ease, box-shadow .2s ease; }
@@ -101,7 +102,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .sheet, .thumb img, nav.tabs a, .cta .primary { transition: none; }
+  .sheet, .thumb img, nav.tabs a, .cta .primary, .doc { transition: none; }
 }
 </style>
 </head>
